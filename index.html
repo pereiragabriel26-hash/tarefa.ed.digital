@@ -80,7 +80,166 @@
             <p>
                 A proposta era construir um shopping de grande porte,
                 capaz de competir com os principais centros comerciais
-                do Brasil.
+       
+:root {
+    /* Cores do tema claro */
+    --cor-fundo: #F5F0E8;
+    --cor-texto: #302B27;
+    --cor-principal: #6B5546;
+    --cor-secundaria: #C4A994;
+    --cor-hover: #8B705C;
+    --cor-superficie: #E8DED2;
+    --cor-card: #FFF9F1;
+    --cor-legenda: #76685D;
+    --cor-clara: #FFF9F1;
+    --cor-rodape: #4A3B32;
+}
+
+/* Configurações gerais */
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--cor-principal);
+    color: var(--cor-clara);
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    color: var(--cor-principal);
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Menu */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: var(--cor-texto);
+    text-decoration: none;
+    background-color: var(--cor-secundaria);
+    margin: 5px;
+    padding: 10px 15px;
+    display: inline-block;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--cor-hover);
+    color: var(--cor-clara);
+}
+
+/* Conteúdo principal */
+main {
+    width: 80%;
+    margin: auto;
+}
+
+section {
+    background-color: var(--cor-superficie);
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* Imagens */
+img {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: auto;
+    border-radius: 12px;
+}
+
+figcaption {
+    text-align: center;
+    font-size: 14px;
+    color: var(--cor-legenda);
+    margin-top: 8px;
+}
+
+/* Cards */
+.container-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background-color: var(--cor-card);
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 6px solid var(--cor-principal);
+    border-radius: 10px;
+    flex: 1 1 300px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-rodape);
+    color: var(--cor-clara);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Botões */
+button {
+    background-color: var(--cor-principal);
+    color: var(--cor-clara);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: var(--cor-hover);
+}
+
+/* Botão curtir */
+.curtir {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+}
+
+/* TEMA ESCURO */
+body.tema-escuro {
+    --cor-fundo: #24211F;
+    --cor-texto: #F2E8DD;
+    --cor-principal: #B89A80;
+    --cor-secundaria: #655347;
+    --cor-hover: #92745D;
+    --cor-superficie: #38312D;
+    --cor-card: #302A26;
+    --cor-legenda: #C2B1A2;
+    --cor-clara: #F8EFE6;
+    --cor-rodape: #191614;
+}
+         do Brasil.
             </p>
 
             <p>
